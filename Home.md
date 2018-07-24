@@ -1,7 +1,7 @@
 # ¡Bienvenido a la wiki de SoF1!!
 
 
-[¿Quiénes somos?](https://github.com/WebSServices1830/SoF1/wiki/Presentaci%C3%B3n-Grupo-de-trabajo)
+[¿Quiénes somos?](https://github.com/IntroCompuMovil18301/EasyTrip/wiki/Presentaci%C3%B3n)
 
 ## Nuestros diagramas de Diseño,
 [Diagramas de Diseño] ()
