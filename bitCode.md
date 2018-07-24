@@ -3,7 +3,7 @@
 Nuestro grupo de desarrollo se llama bit**Code** **!!**
 
 ## Nombre del proyecto
-**EasyTrip**, una aplicación que modernizará la forma en que solicitamos servicios
+**EasyTrip**, es una aplicación móvil con el propósito de conectar al anfitrión y huésped de Alojamientos.
 
 
 
