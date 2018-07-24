@@ -1,7 +1,7 @@
 # ¡Bienvenido a la wiki de bitCode !!
 
 
-[¿Quiénes somos?](https://github.com/IntroCompuMovil18301/EasyTrip/wiki/Presentaci%C3%B3n)
+[¿Quiénes somos?](https://github.com/IntroCompuMovil18301/EasyTrip/wiki/bitCode)
 
 ## Nuestros diagramas de Diseño,
 
