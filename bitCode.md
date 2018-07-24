@@ -3,7 +3,7 @@
 Nuestro grupo de desarrollo se llama bit**Code** **!!**
 
 ## Nombre del proyecto
-**EasyTrip**, es una aplicación móvil con el propósito de conectar al anfitrión y huésped de Alojamientos.
+**EasyTrip**, es una aplicación móvil con el propósito de conectar al anfitrión y huésped de Alojamientos. Ofreciendo servicios de Reserva, Alquiler y Calificaciones.
 
 
 
