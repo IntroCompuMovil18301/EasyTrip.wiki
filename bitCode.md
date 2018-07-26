@@ -19,3 +19,9 @@ Estudiante de Octavo semestre de **I**ngeniería de **S**istemas, intereses en A
 Manejo de lenguajes de programación: **C++, Typescript, Angular, Java, SQL. Pasatiempos Fútbol, Naipes, Acondicionamiento Físico, Kick Boxing.**
 
 
+### Miguel Alejandro Barón Rojas
+
+![](https://www.facebook.com/photo.php?fbid=1171194886344739&set=a.100295186768053.65.100003627150215&type=3&theater)
+
+Estudiante de Ocatavo semestre de Ingenieria de Sistemas.
+Lenguajes de programación: C++, Java swing, Java Script, SQL, MYSQL, HTML 5, PHP, CSS.
