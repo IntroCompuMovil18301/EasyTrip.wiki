@@ -20,7 +20,7 @@ Manejo de lenguajes de programación: **C++, Typescript, Angular, Java, SQL. Pas
 
 ### Miguel Alejandro Barón Rojas
 
-![](https://www.facebook.com/photo.php?fbid=1171194886344739&set=a.100295186768053.65.100003627150215&type=3&theater)
+![](https://avatars0.githubusercontent.com/u/31346715?s=400&u=9db1730a0236b6634a7600bac9de7bcdaf2f9214&v=4)
 
 Estudiante de Ocatavo semestre de Ingenieria de Sistemas.
 Lenguajes de programación: C++, Java swing, Java Script, SQL, MYSQL, HTML 5, PHP, CSS.
