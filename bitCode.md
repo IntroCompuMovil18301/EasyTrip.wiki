@@ -24,3 +24,10 @@ Manejo de lenguajes de programación: **C++, Typescript, Angular, Java, SQL. Pas
 
 Estudiante de Ocatavo semestre de Ingenieria de Sistemas.
 Lenguajes de programación: C++, Java swing, Java Script, SQL, MYSQL, HTML 5, PHP, CSS.
+
+### Oscar Daniel Torres Rodriguez
+
+![](https://avatars3.githubusercontent.com/u/36300388?s=400&u=a5219fbf0306d4fc87e3f9e4e9d8566ea22c1167&v=4)
+
+Estudiante de Octavo semestre de **I**ngeniería de **S**istemas, intereses en sistemas de informacion y Construcción de Software. 
+Manejo de lenguajes de programación: **C++, Java Script, Java, SQL, PHP. Pasatiempos Teatro y Natacion.**
