@@ -1,4 +1,3 @@
-
 ## ¿Cómo nos hacemos llamar?
 Nuestro grupo de desarrollo se llama bit**Code** **!!**
 
