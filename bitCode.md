@@ -31,3 +31,11 @@ Lenguajes de programación: C++, Java swing, Java Script, SQL, MYSQL, HTML 5, PH
 
 Estudiante de Octavo semestre de Ingeniería de Sistemas, intereses en Sistemas de Información y Construcción de Software. 
 Manejo de lenguajes de programación: C++, Java Script, Java, SQL, PHP. Pasatiempos: Teatro y Natacion.
+
+
+### Rafael Jose Lara Caviedes
+
+![](https://avatars2.githubusercontent.com/u/41595883?s=400&u=ca7eb105cd3661913a50de687721e2f7d47c021f&v=4)
+
+studiante de Octavo semestre de Ingeniería de Sistemas.
+Lenguajes de programación: C++, Java, PHP, SQL, MYSQL, CSS.
